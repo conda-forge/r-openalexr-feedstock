@@ -3,7 +3,7 @@
 
 package:
   name: r-openalexr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4574d670b4cbd3434129c33eba7f533852d3e71aa59b980561a84534822c68d6
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
